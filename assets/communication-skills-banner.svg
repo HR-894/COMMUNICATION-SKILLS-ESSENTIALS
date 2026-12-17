@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title description">
+  <title id="title">Essential Communication Skills</title>
+  <desc id="description">An animated learning banner covering communication, personality development, grammar, discourse markers, small talk, and digital presentations.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#071a2f"/>
+      <stop offset="55%" stop-color="#0b2e4f"/>
+      <stop offset="100%" stop-color="#123d66"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#65d6ff"/>
+      <stop offset="50%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#5eead4"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .word {
+        font-family: Inter, "Segoe UI", sans-serif;
+        fill: #f8fafc;
+        font-weight: 800;
+        letter-spacing: 1px;
+      }
+      .label {
+        font-family: Inter, "Segoe UI", sans-serif;
+        fill: #bfeaff;
+        font-weight: 700;
+        letter-spacing: 3px;
+      }
+      .topic {
+        font-family: Inter, "Segoe UI", sans-serif;
+        fill: #dbeafe;
+        font-weight: 700;
+      }
+      .bubble {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: float 4s ease-in-out infinite;
+      }
+      .bubble:nth-of-type(2) { animation-delay: -.8s; }
+      .bubble:nth-of-type(3) { animation-delay: -1.6s; }
+      .bubble:nth-of-type(4) { animation-delay: -2.4s; }
+      .bubble:nth-of-type(5) { animation-delay: -3.2s; }
+      .pulse {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: pulse 2.4s ease-in-out infinite;
+      }
+      .draw {
+        stroke-dasharray: 900;
+        stroke-dashoffset: 900;
+        animation: draw 5s ease-in-out infinite;
+      }
+      @keyframes float {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-10px); }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: .55; transform: scale(.96); }
+        50% { opacity: 1; transform: scale(1.05); }
+      }
+      @keyframes draw {
+        0%, 15% { stroke-dashoffset: 900; }
+        55%, 100% { stroke-dashoffset: 0; }
+      }
+    </style>
+  </defs>
+
+  <rect width="1200" height="320" rx="24" fill="url(#bg)"/>
+  <circle cx="1080" cy="45" r="150" fill="#38bdf8" opacity=".05"/>
+  <circle cx="104" cy="280" r="180" fill="#a78bfa" opacity=".06"/>
+
+  <text x="66" y="82" class="label" font-size="18">PEL100 · ESSENTIAL COMMUNICATION SKILLS</text>
+  <text x="66" y="145" class="word" font-size="48">Communicate with Confidence</text>
+  <rect x="66" y="166" width="1068" height="5" rx="2.5" fill="url(#accent)" filter="url(#glow)" class="draw"/>
+
+  <g class="bubble">
+    <rect x="66" y="205" width="158" height="62" rx="31" fill="#0f3a60" stroke="#65d6ff" stroke-width="2"/>
+    <circle cx="99" cy="236" r="9" fill="#65d6ff"/>
+    <text x="119" y="242" class="topic" font-size="16">SELF</text>
+  </g>
+  <g class="bubble">
+    <rect x="238" y="205" width="176" height="62" rx="31" fill="#0f3a60" stroke="#a78bfa" stroke-width="2"/>
+    <circle cx="271" cy="236" r="9" fill="#a78bfa"/>
+    <text x="291" y="242" class="topic" font-size="16">COMMUNICATE</text>
+  </g>
+  <g class="bubble">
+    <rect x="428" y="205" width="158" height="62" rx="31" fill="#0f3a60" stroke="#5eead4" stroke-width="2"/>
+    <circle cx="461" cy="236" r="9" fill="#5eead4"/>
+    <text x="481" y="242" class="topic" font-size="16">GRAMMAR</text>
+  </g>
+  <g class="bubble">
+    <rect x="600" y="205" width="208" height="62" rx="31" fill="#0f3a60" stroke="#fbbf24" stroke-width="2"/>
+    <circle cx="633" cy="236" r="9" fill="#fbbf24"/>
+    <text x="653" y="242" class="topic" font-size="16">WRITE &amp; CONNECT</text>
+  </g>
+  <g class="bubble">
+    <rect x="822" y="205" width="312" height="62" rx="31" fill="#0f3a60" stroke="#f472b6" stroke-width="2"/>
+    <circle cx="855" cy="236" r="9" fill="#f472b6"/>
+    <text x="875" y="242" class="topic" font-size="16">PRESENT DIGITALLY</text>
+  </g>
+
+  <g class="pulse" filter="url(#glow)">
+    <circle cx="1134" cy="236" r="18" fill="none" stroke="#65d6ff" stroke-width="3"/>
+    <circle cx="1134" cy="236" r="7" fill="#65d6ff"/>
+  </g>
+</svg>
